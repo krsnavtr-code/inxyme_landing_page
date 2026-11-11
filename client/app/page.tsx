@@ -169,13 +169,13 @@ export default function HomePage() {
           </div>
 
           <div className="flex items-center gap-4 text-[11px]">
-            <a href="tel:+919990999561" className="flex items-center gap-1 text-slate-200 hover:text-white">
+            <a href="tel:+919891030303" className="flex items-center gap-1 text-slate-200 hover:text-white">
               <FaPhone className="text-blue-400 text-[10px]" />
-              <span>+91 9990999561</span>
+              <span>+91 9891030303</span>
             </a>
             <span className="text-slate-600">|</span>
             <a
-              href="https://wa.me/919990999561?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Inxyme%20courses."
+              href="https://wa.me/919891030303?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Inxyme%20courses."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-semibold"
@@ -550,7 +550,7 @@ export default function HomePage() {
                 </div>
                 <div>
                   <span className="font-bold block text-slate-900">Support Phone:</span>
-                  <span>+91 9990999561</span>
+                  <span>+91 9891030303</span>
                 </div>
                 <div>
                   <span className="font-bold block text-slate-900">Official Email:</span>
@@ -648,8 +648,8 @@ export default function HomePage() {
               </div>
               <h4 className="text-base font-bold text-white">Official Telephone</h4>
               <div className="space-y-1 text-xs text-slate-300">
-                <p>Helpline / Admissions: <a href="tel:+919990999561" className="text-blue-400 hover:underline font-bold">+91 9990999561</a></p>
-                <p>Support / WhatsApp: <a href="https://wa.me/919990999561" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline font-bold">+91 9990999561</a></p>
+                <p>Helpline / Admissions: <a href="tel:+919891030303" className="text-blue-400 hover:underline font-bold">+91 9891030303</a></p>
+                <p>Support / WhatsApp: <a href="https://wa.me/919891030303" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline font-bold">+91 9891030303</a></p>
               </div>
               <p className="text-[11px] text-slate-400 pt-1">
                 Mon–Sat: 9:30 AM – 6:30 PM IST
@@ -774,8 +774,8 @@ export default function HomePage() {
                 </li>
                 <li className="flex items-center gap-2">
                   <FaPhone className="text-emerald-500 shrink-0" />
-                  <a href="tel:+919990999561" className="hover:text-white">
-                    +91 9990999561
+                  <a href="tel:+919891030303" className="hover:text-white">
+                    +91 9891030303
                   </a>
                 </li>
                 <li className="flex items-center gap-2">

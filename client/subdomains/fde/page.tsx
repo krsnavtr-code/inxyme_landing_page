@@ -270,7 +270,7 @@ export default function FdePage({ subdomain = "fde" }: { subdomain?: string }) {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-[11px] text-[#8899bb] leading-relaxed">
             <div>
               <strong className="text-slate-300 block mb-1">Corporate Office &amp; Support:</strong>
-              <p>B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301 | Helpline: +91 9990999561 | Email: info@inxyme.com</p>
+              <p>B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301 | Helpline: +91 9891030303 | Email: info@inxyme.com</p>
             </div>
             <div>
               <strong className="text-slate-300 block mb-1">Statutory Educational Disclaimer:</strong>

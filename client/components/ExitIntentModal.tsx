@@ -87,7 +87,7 @@ export default function ExitIntentModal({ onPayNow }: ExitIntentModalProps) {
     const text = encodeURIComponent(
       `Hi Inxyme, I was looking at the SAP Webinar registration (${formData.name ? `Name: ${formData.name}, ` : ""}${formData.courseInterest}). Please send me full webinar details!`
     );
-    window.open(`https://wa.me/919990999561?text=${text}`, "_blank");
+    window.open(`https://wa.me/919891030303?text=${text}`, "_blank");
     markConverted();
     closeModal();
   };

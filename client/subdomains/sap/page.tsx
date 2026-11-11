@@ -50,9 +50,9 @@ import {
 } from "react-icons/fa";
 
 const WHATSAPP_URL =
-  "https://wa.me/919990999561?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Inxyme%20SAP%20training%20and%20certification%20courses.";
+  "https://wa.me/919891030303?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Inxyme%20SAP%20training%20and%20certification%20courses.";
 
-const PHONE_NUMBER = "+919990999561";
+const PHONE_NUMBER = "+919891030303";
 
 const logoImg = "/images/Inxyme%20png%20logo.png";
 

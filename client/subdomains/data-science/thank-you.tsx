@@ -42,10 +42,10 @@ export default function DataScienceThankYou({ subdomain = "data-science" }: { su
             </div>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-3.5">
-            <a href="https://wa.me/919990999561?text=Hi%2C%20I%20just%20enquired%20about%20the%20Inxyme%20Data%20Science%20Course%20and%20need%20more%20details." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#20c76a] hover:bg-[#1bb35e] text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-all">
+            <a href="https://wa.me/919891030303?text=Hi%2C%20I%20just%20enquired%20about%20the%20Inxyme%20Data%20Science%20Course%20and%20need%20more%20details." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#20c76a] hover:bg-[#1bb35e] text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-all">
               <span>Chat on WhatsApp</span><span>💬</span>
             </a>
-            <a href="tel:+919990999561" className="inline-flex items-center gap-2 bg-[#1565c0] hover:bg-[#0d47a1] text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-all">
+            <a href="tel:+919891030303" className="inline-flex items-center gap-2 bg-[#1565c0] hover:bg-[#0d47a1] text-white font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-all">
               <span>Call Our Advisor</span><span>📞</span>
             </a>
             <Link href="/" className="inline-flex items-center gap-2 bg-[#f1f4f9] hover:bg-[#e4e8f0] text-[#17243a] font-bold text-xs sm:text-sm px-5 py-3.5 rounded-xl transition-all">Return Back</Link>

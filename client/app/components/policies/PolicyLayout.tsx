@@ -84,11 +84,11 @@ export default function PolicyLayout({
           {/* Quick Contact CTA */}
           <div className="flex items-center gap-3">
             <a
-              href="tel:+919990999561"
+              href="tel:+919891030303"
               className="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors"
             >
               <FaPhone className="text-blue-600 text-xs" />
-              <span>+91 9990999561</span>
+              <span>+91 9891030303</span>
             </a>
             <Link
               href="/contact-us"
@@ -175,9 +175,9 @@ export default function PolicyLayout({
                   <div>
                     <span className="font-bold text-slate-800 block">Official Support Contact:</span>
                     <div className="space-y-1 mt-1">
-                      <a href="tel:+919990999561" className="flex items-center gap-1.5 text-blue-600 hover:underline">
+                      <a href="tel:+919891030303" className="flex items-center gap-1.5 text-blue-600 hover:underline">
                         <FaPhone className="text-slate-400" />
-                        <span>+91 9990999561</span>
+                        <span>+91 9891030303</span>
                       </a>
                       <a href="mailto:info@inxyme.com" className="flex items-center gap-1.5 text-blue-600 hover:underline">
                         <FaEnvelope className="text-slate-400" />
@@ -353,8 +353,8 @@ export default function PolicyLayout({
                 </li>
                 <li className="flex items-center gap-2">
                   <FaPhone className="text-emerald-500 shrink-0" />
-                  <a href="tel:+919990999561" className="hover:text-white">
-                    +91 9990999561
+                  <a href="tel:+919891030303" className="hover:text-white">
+                    +91 9891030303
                   </a>
                 </li>
                 <li className="flex items-center gap-2">

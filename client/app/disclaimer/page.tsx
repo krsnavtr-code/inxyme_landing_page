@@ -119,7 +119,7 @@ export default function DisclaimerPage() {
             If you have questions regarding our trademark policies, terms, or disclosures, please contact:
           </p>
           <p>
-            <strong>Inxyme Compliance Team:</strong> <a href="mailto:info@inxyme.com" className="text-blue-600 underline">info@inxyme.com</a> | Helpline: +91 9990999561 | B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301.
+            <strong>Inxyme Compliance Team:</strong> <a href="mailto:info@inxyme.com" className="text-blue-600 underline">info@inxyme.com</a> | Helpline: +91 9891030303 | B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301.
           </p>
         </section>
       </div>

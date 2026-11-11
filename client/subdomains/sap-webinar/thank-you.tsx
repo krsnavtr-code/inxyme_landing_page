@@ -94,7 +94,7 @@ export default function SapWebinarThankYou({
                 </p>
               </div>
               <a
-                href="https://wa.me/919990999561?text=Hi%20Inxyme%2C%20I%20have%20registered%20for%20the%20%E2%82%B99%20SAP%20Career%20Webinar.%20Please%20add%20me%20to%20the%20VIP%20WhatsApp%20group%20and%20share%20the%20session%20link."
+                href="https://wa.me/919891030303?text=Hi%20Inxyme%2C%20I%20have%20registered%20for%20the%20%E2%82%B99%20SAP%20Career%20Webinar.%20Please%20add%20me%20to%20the%20VIP%20WhatsApp%20group%20and%20share%20the%20session%20link."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-slate-950 font-black text-sm px-6 py-4 rounded-xl shadow-lg transition-transform hover:scale-[1.02] shrink-0"
@@ -176,7 +176,7 @@ export default function SapWebinarThankYou({
           {/* ACTION BUTTONS */}
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
-              href="https://wa.me/919990999561?text=Hi%20Inxyme%2C%20I%20have%20registered%20for%20the%20%E2%82%B99%20SAP%20Career%20Webinar%20and%20have%20a%20question."
+              href="https://wa.me/919891030303?text=Hi%20Inxyme%2C%20I%20have%20registered%20for%20the%20%E2%82%B99%20SAP%20Career%20Webinar%20and%20have%20a%20question."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-lg transition-transform hover:scale-105"
@@ -185,11 +185,11 @@ export default function SapWebinarThankYou({
               <span>Talk to Webinar Team</span>
             </a>
             <a
-              href="tel:+919990999561"
+              href="tel:+919891030303"
               className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm px-5 py-3.5 rounded-xl border border-white/20 transition-colors"
             >
               <FaPhoneAlt className="text-xs text-amber-400" />
-              <span>Call Helpline: +91 99909 99561</span>
+              <span>Call Helpline: +91 98910 30303</span>
             </a>
           </div>
         </div>

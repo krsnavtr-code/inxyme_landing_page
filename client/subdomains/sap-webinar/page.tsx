@@ -46,7 +46,7 @@ import { posthogTrackCourseView, posthogCapture } from "../../utils/posthog";
 import { identifyVisitor } from "../../utils/visitorTracker";
 
 const WHATSAPP_URL =
-  "https://wa.me/919990999561?text=Hi%20Inxyme%2C%20I%20saw%20your%20%E2%82%B99%20SAP%20Career%20Webinar%20ad%20and%20want%20to%20know%20more%20details.";
+  "https://wa.me/919891030303?text=Hi%20Inxyme%2C%20I%20saw%20your%20%E2%82%B99%20SAP%20Career%20Webinar%20ad%20and%20want%20to%20know%20more%20details.";
 
 const LOGO_SRC = "/images/Inxyme%20png%20logo.png";
 
@@ -619,10 +619,10 @@ export default function SapWebinarPage() {
 
             <div className="flex items-center gap-2.5">
               <a
-                href="tel:+919990999561"
+                href="tel:+919891030303"
                 className="hidden sm:inline-flex items-center gap-1 text-xs font-semibold text-slate-300 hover:text-white"
               >
-                <FaPhoneAlt className="text-amber-400 text-[11px]" /> +91 99909 99561
+                <FaPhoneAlt className="text-amber-400 text-[11px]" /> +91 98910 30303
               </a>
               <button
                 onClick={() => openModalForm()}
@@ -1320,7 +1320,7 @@ export default function SapWebinarPage() {
             </div>
             <div className="text-center md:text-right space-y-0.5">
               <span className="text-[11px] text-slate-300 block font-bold">Webinar Helpline:</span>
-              <a href="tel:+919990999561" className="text-amber-400 font-bold text-xs hover:underline block">+91 99909 99561</a>
+              <a href="tel:+919891030303" className="text-amber-400 font-bold text-xs hover:underline block">+91 98910 30303</a>
               <span className="text-[10px] text-slate-500 block">Mon - Sun (9:00 AM - 9:00 PM IST)</span>
             </div>
           </div>

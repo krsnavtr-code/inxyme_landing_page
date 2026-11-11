@@ -112,8 +112,8 @@ export default function ContactUsPage() {
             </div>
             <h4 className="font-bold text-slate-900 text-sm">Official Helplines</h4>
             <div className="space-y-1 text-xs text-slate-600">
-              <p>Helpline / Admissions: <a href="tel:+919990999561" className="text-blue-600 font-bold hover:underline">+91 9990999561</a></p>
-              <p>WhatsApp Desk: <a href="https://wa.me/919990999561" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-bold hover:underline">+91 9990999561</a></p>
+              <p>Helpline / Admissions: <a href="tel:+919891030303" className="text-blue-600 font-bold hover:underline">+91 9891030303</a></p>
+              <p>WhatsApp Desk: <a href="https://wa.me/919891030303" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-bold hover:underline">+91 9891030303</a></p>
             </div>
           </div>
 
@@ -154,7 +154,7 @@ export default function ContactUsPage() {
             </p>
           </div>
           <a
-            href="https://wa.me/919990999561?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Inxyme%20certification%20courses."
+            href="https://wa.me/919891030303?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20Inxyme%20certification%20courses."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-white text-emerald-800 font-black text-xs rounded-xl shadow-sm hover:bg-emerald-50 transition-all shrink-0"

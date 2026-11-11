@@ -751,7 +751,7 @@ export default function ProgramLandingTemplate({
             <strong>Disclaimer:</strong> {footerDisclaimer}
           </div>
           <div className="text-xs text-[#667085]">
-            Corporate Office: B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301 | Phone: +91 9990999561 | Email: info@inxyme.com
+            Corporate Office: B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301 | Phone: +91 9891030303 | Email: info@inxyme.com
           </div>
           <p className="text-center text-xs text-[#667085]">
             &copy; 2026 Inxyme. All rights reserved.
