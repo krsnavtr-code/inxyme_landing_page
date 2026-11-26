@@ -19,7 +19,9 @@ export default function PrivacyPolicyPage() {
       <div className="space-y-8 text-sm">
         <section className="space-y-3">
           <p className="lead text-base text-slate-700 font-medium">
-            This Privacy Policy applies to all services, websites, landing pages, and educational offerings provided by <strong>Inxyme (&quot;Inxyme E-Learning&quot;, &quot;we&quot;, &quot;our&quot;, or &quot;us&quot;)</strong>. We take personal data privacy and digital transparency very seriously, adhering strictly to applicable data protection laws and advertising guidelines, including Google Ads User Consent policies.
+            This Privacy Policy applies to all services, websites, landing pages, and educational offerings provided by{" "}
+            <strong>Eklavya Centre of Excellence Pvt. Ltd.</strong> operating under its recognized brand name{" "}
+            <strong>Inxyme (&quot;Company&quot;, &quot;Inxyme&quot;, &quot;we&quot;, &quot;our&quot;, or &quot;us&quot;)</strong>. We take personal data privacy and digital transparency very seriously, adhering strictly to applicable data protection laws and advertising guidelines, including Google Ads User Consent policies.
           </p>
           <p>
             By accessing our website, filling out an enquiry form, or enrolling in any course, you agree to the collection and use of information in accordance with this Privacy Policy.
@@ -123,10 +125,12 @@ export default function PrivacyPolicyPage() {
             For questions, grievances, or requests concerning this Privacy Policy, please reach out to our designated Privacy Support Team:
           </p>
           <div className="text-xs text-slate-700 space-y-1">
-            <p><strong>Entity:</strong> Inxyme E-Learning</p>
+            <p><strong>Registered Company:</strong> Eklavya Centre of Excellence Pvt. Ltd.</p>
+            <p><strong>Operating Brand Name:</strong> Inxyme</p>
             <p><strong>Physical Address:</strong> B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301, India</p>
             <p><strong>Email:</strong> <a href="mailto:info@inxyme.com" className="text-blue-600 underline">info@inxyme.com</a></p>
             <p><strong>Helpline:</strong> +91 9891030303</p>
+            <p><strong>Jurisdiction:</strong> Any kind of legal dispute will come under jurisdiction of Delhi High Court.</p>
           </div>
         </section>
       </div>

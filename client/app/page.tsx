@@ -526,7 +526,8 @@ export default function HomePage() {
             </h2>
             <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
               <p>
-                <strong>Inxyme (Inxyme E-Learning)</strong> is an independent vocational training and certification institute established to bridge the gap between academic theory and practical enterprise needs.
+                <strong>Inxyme</strong> is the flagship online learning and certification brand of{" "}
+                <strong>Eklavya Centre of Excellence Pvt. Ltd.</strong>, established to bridge the gap between academic theory and practical enterprise needs.
               </p>
               <p>
                 We operate out of our corporate training facility at <strong>B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301</strong>. Our programs are mentored by working consultants who bring real-time implementation challenges into every classroom.
@@ -541,8 +542,8 @@ export default function HomePage() {
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-slate-700">
                 <div>
-                  <span className="font-bold block text-slate-900">Entity:</span>
-                  <span>Inxyme E-Learning</span>
+                  <span className="font-bold block text-slate-900">Registered Company &amp; Brand:</span>
+                  <span>Eklavya Centre of Excellence Pvt. Ltd. (Brand: Inxyme)</span>
                 </div>
                 <div>
                   <span className="font-bold block text-slate-900">Registered Office:</span>
@@ -689,8 +690,8 @@ export default function HomePage() {
               <p className="text-[12px] leading-relaxed text-slate-400">
                 Inxyme is an independent professional learning platform offering industry-aligned certification and training courses in SAP, Data Science, AI/ML, and Software Development.
               </p>
-              <div className="text-[11px] text-slate-500">
-                Entity: Inxyme E-Learning
+              <div className="text-[11px] text-slate-400">
+                Company: Eklavya Centre of Excellence Pvt. Ltd. | Brand: Inxyme
               </div>
             </div>
 

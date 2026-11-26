@@ -19,7 +19,8 @@ export default function TermsConditionsPage() {
       <div className="space-y-8 text-sm">
         <section className="space-y-3">
           <p className="lead text-base text-slate-700 font-medium">
-            Welcome to <strong>Inxyme (&quot;Inxyme E-Learning&quot;)</strong>. These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to our website, digital platforms, course registrations, training programs, and educational services.
+            Welcome to <strong>Inxyme</strong>, the flagship online learning brand of{" "}
+            <strong>Eklavya Centre of Excellence Pvt. Ltd.</strong> These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to our website, digital platforms, course registrations, training programs, and educational services operated by Eklavya Centre of Excellence Pvt. Ltd. under the Inxyme brand.
           </p>
           <p>
             By submitting an inquiry, registering for an information session, or enrolling in any course offered by Inxyme, you agree to be bound by these Terms. If you do not accept these Terms in full, you must not use our educational services.
@@ -130,10 +131,10 @@ export default function TermsConditionsPage() {
         <section className="bg-slate-100 rounded-xl p-5 border border-slate-200 space-y-2 text-xs">
           <h3 className="font-bold text-slate-900">7. Jurisdiction &amp; Legal Notices</h3>
           <p className="text-slate-600">
-            These Terms shall be governed by and construed in accordance with the laws of India, with exclusive jurisdiction situated in the courts of Noida / Gautam Buddha Nagar, Uttar Pradesh.
+            These Terms shall be governed by and construed in accordance with the laws of India. Any kind of legal dispute will come under jurisdiction of Delhi High Court.
           </p>
           <p className="text-slate-600">
-            For legal inquiries or enrollment disputes, contact: <a href="mailto:info@inxyme.com" className="text-blue-600 font-semibold underline">info@inxyme.com</a> | Corporate Office: B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301.
+            For legal inquiries or enrollment disputes with Eklavya Centre of Excellence Pvt. Ltd. (Operating Brand: Inxyme), contact: <a href="mailto:info@inxyme.com" className="text-blue-600 font-semibold underline">info@inxyme.com</a> | Corporate Office: B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301.
           </p>
         </section>
       </div>

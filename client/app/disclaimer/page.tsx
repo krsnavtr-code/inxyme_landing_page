@@ -42,7 +42,8 @@ export default function DisclaimerPage() {
             1. Independent Training Provider Status
           </h2>
           <p>
-            <strong>Inxyme (Inxyme E-Learning)</strong> is an independent vocational and technical e-learning platform headquartered at <strong>B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301, India</strong>.
+            <strong>Inxyme</strong> is the public e-learning brand operated by{" "}
+            <strong>Eklavya Centre of Excellence Pvt. Ltd.</strong>, an independent vocational and technical learning company headquartered at <strong>B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301, India</strong>.
           </p>
           <p>
             The courses offered by Inxyme are privately developed, industry-oriented professional skill training and certification programs. We do NOT grant university academic degrees (such as B.Tech, M.Tech, or MBA degrees). Our certifications reflect completion of practical, job-oriented curriculum modules evaluated by our instructors.
@@ -119,7 +120,10 @@ export default function DisclaimerPage() {
             If you have questions regarding our trademark policies, terms, or disclosures, please contact:
           </p>
           <p>
-            <strong>Inxyme Compliance Team:</strong> <a href="mailto:info@inxyme.com" className="text-blue-600 underline">info@inxyme.com</a> | Helpline: +91 9891030303 | B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301.
+            <strong>Eklavya Centre of Excellence Pvt. Ltd. (Inxyme) Compliance Team:</strong> <a href="mailto:info@inxyme.com" className="text-blue-600 underline">info@inxyme.com</a> | Helpline: +91 9891030303 | B-127, B Block, Sector 2, Noida, Uttar Pradesh 201301.
+          </p>
+          <p>
+            Any kind of legal dispute will come under jurisdiction of Delhi High Court.
           </p>
         </section>
       </div>

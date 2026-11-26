@@ -34,7 +34,8 @@ export default function AboutUsPage() {
             Who We Are
           </h2>
           <p>
-            <strong>Inxyme (Inxyme E-Learning)</strong> is a premier, independent professional training and certification platform dedicated to bridging the critical gap between academic knowledge and industry-demanded technical proficiencies.
+            <strong>Inxyme</strong> is the flagship online learning and certification brand of{" "}
+            <strong>Eklavya Centre of Excellence Pvt. Ltd.</strong>, dedicated to bridging the critical gap between academic knowledge and industry-demanded technical proficiencies.
           </p>
           <p>
             Founded by passionate technology professionals and veteran enterprise consultants, Inxyme provides comprehensive, real-world, hands-on training across high-demand enterprise domains including <strong>SAP Technologies (S/4HANA, ABAP, FICO, MM, SD, PP)</strong>, <strong>Data Science</strong>, <strong>Artificial Intelligence &amp; Machine Learning</strong>, and <strong>Full-Stack Software Engineering</strong>.
@@ -52,8 +53,9 @@ export default function AboutUsPage() {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
             <div className="space-y-1.5 p-3.5 bg-white rounded-lg border border-slate-200">
-              <span className="font-bold text-slate-800 block">Registered Operational Entity:</span>
-              <span className="text-slate-600">Inxyme / Inxyme E-Learning</span>
+              <span className="font-bold text-slate-800 block">Registered Company &amp; Public Brand:</span>
+              <span className="text-slate-700 font-semibold block">Eklavya Centre of Excellence Pvt. Ltd.</span>
+              <span className="text-slate-600 block">Operating Brand Name: Inxyme</span>
             </div>
             <div className="space-y-1.5 p-3.5 bg-white rounded-lg border border-slate-200">
               <span className="font-bold text-slate-800 block">Nature of Operations:</span>

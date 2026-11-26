@@ -48,8 +48,8 @@ export default function Footer({
             <p className="text-[11px] leading-relaxed text-slate-400">
               Inxyme is an independent professional vocational learning platform offering job-ready certification courses in SAP, Data Science, AI/ML, and Full-Stack Engineering.
             </p>
-            <div className="text-[11px] text-slate-500">
-              Entity: Inxyme E-Learning
+            <div className="text-[11px] text-slate-400">
+              Company: Eklavya Centre of Excellence Pvt. Ltd. | Brand: Inxyme
             </div>
           </div>
 
@@ -151,13 +151,13 @@ export default function Footer({
             <strong>Inxyme</strong> is an independent vocational e-learning platform offering career-oriented certification courses. SAP, SAP S/4HANA, ABAP, FICO, MM, SD, and PP are registered trademarks of SAP SE in Germany and other countries. Inxyme is NOT affiliated with, endorsed by, or an authorized training partner of SAP SE. All programs are independent educational modules designed to build hands-on competency.
           </p>
           <p>
-            All course fees, schedules, and completion timelines are managed by Inxyme. Placement support is provided on a best-effort basis and does not constitute a guaranteed salary or employment promise.
+            All course fees, schedules, and completion timelines are managed by Inxyme. Placement support is provided on a best-effort basis and does not constitute a guaranteed salary or employment promise. Any kind of legal dispute will come under jurisdiction of Delhi High Court.
           </p>
         </div>
 
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-slate-500 text-[11px] pt-2">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left text-slate-400 text-[11px] pt-2">
           <div>
-            &copy; {new Date().getFullYear()} Inxyme. All rights reserved.
+            &copy; {new Date().getFullYear()} Inxyme — A brand of Eklavya Centre of Excellence Pvt. Ltd. All rights reserved.
           </div>
           <div className="flex flex-wrap items-center justify-center gap-4 text-slate-400 font-medium">
             <Link href="/about-us" className="hover:text-white transition-colors">
