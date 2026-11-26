@@ -54,7 +54,7 @@ const WHATSAPP_URL =
 
 const PHONE_NUMBER = "+919891030303";
 
-const logoImg = "/images/Inxyme%20png%20logo.png";
+const logoImg = "/images/inxyme-logo.png";
 
 const sapCourses = [
   {

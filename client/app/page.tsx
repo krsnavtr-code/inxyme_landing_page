@@ -192,7 +192,7 @@ export default function HomePage() {
         <div className="w-[min(1240px,94%)] mx-auto h-20 flex items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-3">
             <img
-              src="/images/Inxyme%20png%20logo.png"
+              src="/images/inxyme-logo.png"
               alt="Inxyme"
               className="h-12 w-auto object-contain"
             />
@@ -681,7 +681,7 @@ export default function HomePage() {
             <div className="space-y-4">
               <Link href="/" className="inline-block bg-white/95 px-3 py-1.5 rounded-xl shadow-xs">
                 <img
-                  src="/images/Inxyme%20png%20logo.png"
+                  src="/images/inxyme-logo.png"
                   alt="Inxyme"
                   className="h-10 w-auto object-contain"
                 />

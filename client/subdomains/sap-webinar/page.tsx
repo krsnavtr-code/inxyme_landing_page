@@ -48,7 +48,7 @@ import { identifyVisitor } from "../../utils/visitorTracker";
 const WHATSAPP_URL =
   "https://wa.me/919891030303?text=Hi%20Inxyme%2C%20I%20saw%20your%20%E2%82%B99%20SAP%20Career%20Webinar%20ad%20and%20want%20to%20know%20more%20details.";
 
-const LOGO_SRC = "/images/Inxyme%20png%20logo.png";
+const LOGO_SRC = "/images/inxyme-logo.png";
 
 const COURSE_DIRECTIONS = [
   {
@@ -1313,7 +1313,9 @@ export default function SapWebinarPage() {
         <div className="w-[min(1200px,94%)] mx-auto space-y-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 pb-5 border-b border-white/10">
             <div className="space-y-1.5 text-center md:text-left">
-              <img src={LOGO_SRC} alt="Inxyme" className="h-7 w-auto mx-auto md:mx-0 object-contain bg-white/90 p-1 rounded" />
+              <div className="inline-flex items-center bg-white/95 px-2.5 py-1 rounded-lg shadow-xs mx-auto md:mx-0">
+                <img src={LOGO_SRC} alt="Inxyme" className="h-7 w-auto object-contain" />
+              </div>
               <p className="text-[11px] text-slate-400 max-w-sm">
                 Inxyme E-Learning — India&apos;s leading enterprise ERP and SAP certification training partner.
               </p>

@@ -9,7 +9,7 @@ export default function AiMlThankYou({ subdomain = "ai-ml" }: { subdomain?: stri
         <div className="w-[min(1160px,92%)] mx-auto h-[68px] flex items-center justify-between">
           <Link href="/" className="inline-block bg-white/95 px-3 py-1.5 rounded-xl shadow-xs">
             <img
-              src="/images/Inxyme%20png%20logo.png"
+              src="/images/inxyme-logo.png"
               alt="Inxyme"
               className="h-9 w-auto object-contain"
             />

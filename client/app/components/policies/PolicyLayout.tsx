@@ -35,7 +35,7 @@ export default function PolicyLayout({
           {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-3 group">
             <img
-              src="/images/Inxyme%20png%20logo.png"
+              src="/images/inxyme-logo.png"
               alt="Inxyme"
               className="h-12 w-auto object-contain"
             />
@@ -265,7 +265,7 @@ export default function PolicyLayout({
             <div className="space-y-4">
               <Link href="/" className="inline-block bg-white/95 px-3 py-1.5 rounded-xl shadow-xs">
                 <img
-                  src="/images/Inxyme%20png%20logo.png"
+                  src="/images/inxyme-logo.png"
                   alt="Inxyme"
                   className="h-10 w-auto object-contain"
                 />

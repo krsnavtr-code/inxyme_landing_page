@@ -46,7 +46,7 @@ export default function SapWebinarThankYou({
           className="inline-flex items-center gap-2 bg-white/95 px-4 py-2 rounded-2xl shadow-md hover:scale-105 transition-transform"
         >
           <img
-            src="/images/Inxyme%20png%20logo.png"
+            src="/images/inxyme-logo.png"
             alt="Inxyme"
             className="h-9 sm:h-10 w-auto object-contain"
           />

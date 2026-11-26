@@ -293,7 +293,7 @@ export default function ProgramLandingTemplate({
         <div className="w-[min(1180px,92%)] mx-auto h-[68px] flex items-center justify-between">
           <Link href="/">
             <img
-              src="/images/Inxyme%20png%20logo.png"
+              src="/images/inxyme-logo.png"
               alt="Inxyme"
               className="h-10 sm:h-12 w-auto object-contain"
             />
@@ -730,7 +730,7 @@ export default function ProgramLandingTemplate({
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-4 border-b border-[#e2e8f0]">
             <Link href="/">
               <img
-                src="/images/Inxyme%20png%20logo.png"
+                src="/images/inxyme-logo.png"
                 alt="Inxyme"
                 className="h-9 w-auto object-contain"
               />

@@ -60,7 +60,7 @@ export default function DataSciencePage({ subdomain = "data-science" }: { subdom
         <div className="w-[min(1200px,94%)] mx-auto h-[68px] flex items-center justify-between">
           <Link href="/">
             <img
-              src="/images/Inxyme%20png%20logo.png"
+              src="/images/inxyme-logo.png"
               alt="Inxyme"
               className="h-10 sm:h-12 w-auto object-contain"
             />
@@ -247,7 +247,7 @@ export default function DataSciencePage({ subdomain = "data-science" }: { subdom
             <div>
               <Link href="/" className="inline-block bg-white/95 px-3 py-1.5 rounded-xl shadow-xs">
                 <img
-                  src="/images/Inxyme%20png%20logo.png"
+                  src="/images/inxyme-logo.png"
                   alt="Inxyme"
                   className="h-10 w-auto object-contain"
                 />

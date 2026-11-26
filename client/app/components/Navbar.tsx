@@ -35,7 +35,7 @@ export default function Navbar({
             className="flex items-center"
           >
             <img
-              src="/images/Inxyme%20png%20logo.png"
+              src="/images/inxyme-logo.png"
               alt="Inxyme"
               className="h-10 sm:h-12 w-auto object-contain"
             />

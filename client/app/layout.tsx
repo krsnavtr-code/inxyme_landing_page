@@ -27,7 +27,12 @@ export const metadata: Metadata = {
   description:
     "Inxyme is a premier e-learning platform offering job-ready certification courses in SAP, Data Science, AI/ML, and more. Start your career transformation today.",
   icons: {
-    icon: "/icon.webp",
+    icon: [
+      { rel: "icon", type: "image/png", url: "/images/inxyme-logo.png" },
+      { rel: "icon", type: "image/x-icon", url: "/favicon.ico" },
+    ],
+    shortcut: "/images/inxyme-logo.png",
+    apple: "/images/inxyme-logo.png",
   },
   verification: {
     google: "CknxLEi-2fHtHDEyeKydZvqLUFbx5eRVDUNT7UM_ueo",
