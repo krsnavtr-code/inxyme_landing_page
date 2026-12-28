@@ -147,6 +147,50 @@ s0.parentNode.insertBefore(s1,s0);
         <VisitorTracker />
         <CounselorChatBot />
         {children}
+        <Script
+          id="cv-utm-tracker"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                try {
+                  var params = new URLSearchParams(window.location.search);
+                  var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'gclid', 'fbclid'];
+                  var hasNewUtm = utmKeys.some(function(k) { return params.has(k); });
+                  var existing = {};
+                  try { existing = JSON.parse(localStorage.getItem('cv_utm_tracking') || '{}'); } catch(e) {}
+                  if (hasNewUtm || !existing.page_url) {
+                    var data = {
+                      utm_source: params.get('utm_source') || existing.utm_source || '',
+                      utm_medium: params.get('utm_medium') || existing.utm_medium || '',
+                      utm_campaign: params.get('utm_campaign') || existing.utm_campaign || '',
+                      gclid: params.get('gclid') || existing.gclid || '',
+                      fbclid: params.get('fbclid') || existing.fbclid || '',
+                      page_url: window.location.href
+                    };
+                    localStorage.setItem('cv_utm_tracking', JSON.stringify(data));
+                  }
+
+                  var origFetch = window.fetch;
+                  window.fetch = function(input, init) {
+                    try {
+                      var url = typeof input === 'string' ? input : (input && input.url) || '';
+                      if (init && init.method && init.method.toUpperCase() === 'POST' && (url.indexOf('/api/leads') !== -1 || url.indexOf('/api/capture') !== -1) && typeof init.body === 'string') {
+                        var saved = JSON.parse(localStorage.getItem('cv_utm_tracking') || '{}');
+                        var bodyObj = JSON.parse(init.body);
+                        ['utm_source', 'utm_medium', 'utm_campaign', 'gclid', 'fbclid', 'page_url'].forEach(function(k) {
+                          if (!bodyObj[k] && saved[k]) bodyObj[k] = saved[k];
+                        });
+                        init = Object.assign({}, init, { body: JSON.stringify(bodyObj) });
+                      }
+                    } catch(e) {}
+                    return origFetch.apply(this, arguments);
+                  };
+                } catch(e) {}
+              })();
+            `,
+          }}
+        />
       </body>
     </html>
   );
