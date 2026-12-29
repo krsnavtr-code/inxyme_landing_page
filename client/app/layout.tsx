@@ -147,6 +147,7 @@ s0.parentNode.insertBefore(s1,s0);
         <VisitorTracker />
         <CounselorChatBot />
         {children}
+        {/* [GenLead Integration] Global UTM & Click-ID (gclid/fbclid) tracker for all lead forms */}
         <Script
           id="cv-utm-tracker"
           strategy="afterInteractive"

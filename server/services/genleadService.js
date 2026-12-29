@@ -1,3 +1,4 @@
+// [GenLead Integration] Replaced old /api/push-lead with Universal Lead Capture API (/api/v1/leads/capture)
 const GENLEAD_CAPTURE_URL =
   process.env.GENLEAD_CAPTURE_URL;
 const GENLEAD_API_KEY =
