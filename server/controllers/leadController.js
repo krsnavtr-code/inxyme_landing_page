@@ -1,4 +1,4 @@
-﻿const db = require("../config/db");
+const db = require("../config/db");
 const { sendLeadNotificationToAdmin } = require("../services/mailService");
 const { pushToGenlead } = require("../services/genleadService");
 
@@ -110,7 +110,12 @@ exports.captureLead = async (req, res) => {
       course: program || specialisation || qualification || cleanSubdomain || "Landing Page",
       source: source || "Landing Page",
       lead_type: "Landing Page Lead",
-      landing_page: req.headers.referer || "",
+      landing_page: req.body.page_url || req.headers.referer || "",
+      utm_source: req.body.utm_source || req.query.utm_source || null,
+      utm_medium: req.body.utm_medium || req.query.utm_medium || null,
+      utm_campaign: req.body.utm_campaign || req.query.utm_campaign || null,
+      gclid: req.body.gclid || req.query.gclid || null,
+      fbclid: req.body.fbclid || req.query.fbclid || null,
       message: [
         state ? `State: ${state.trim()}` : "",
         cleanTimeSlot ? `Slot: ${cleanTimeSlot}` : "",
